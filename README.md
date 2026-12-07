@@ -8,7 +8,7 @@ Course: Artificial Intelligence (23CS5PCAIN)
 
 Lab in-charge: Anusha V
 
-The `experiments/` directory contains twelve runnable Python programs for the ten lab experiments. `outputs/` contains their captured console output. The original `week_1/` files are retained.
+The `experiments/` directory contains twelve runnable Python programs for the ten lab experiments. `outputs/` contains their captured console output.
 
 Run with Python 3; no external packages are required:
 
@@ -46,4 +46,4 @@ The notebook has no complete tic-tac-toe transcript, so its demo output is a fre
 
 ## Report
 
-The report is in `report/`, with the notebook scans arranged by experiment. Formatting references were the supplied sample Word record and Chetan Kansal's sample report. The experiment questions and handwritten examples come from Gaurang's supplied notebook PDFs. The new implementations are in `experiments/`; the earlier Week 1 files remain unchanged.
+The report is in `report/`, with the notebook scans arranged by experiment. Formatting references were the supplied sample Word record and Chetan Kansal's sample report. The experiment questions and handwritten examples come from Gaurang's supplied notebook PDFs. All program implementations are in `experiments/`.
