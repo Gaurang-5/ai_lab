@@ -46,4 +46,4 @@ The notebook has no complete tic-tac-toe transcript, so its demo output is a fre
 
 ## Report
 
-The report is in `report/`, with the notebook scans arranged by experiment. Formatting references were the supplied sample Word record and Chetan Kansal's sample report. The experiment questions and handwritten examples come from Gaurang's supplied notebook PDFs. All program implementations are in `experiments/`.
+The report is in `report/`, with notebook scans arranged by experiment. Programs are in `experiments/`, and their outputs are in `outputs/`.
