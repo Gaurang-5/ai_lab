@@ -1,0 +1,26 @@
+Gaurang Bhatia | 1WA24CS117
+X plays cell 1
+X . .
+. . .
+. . .
+O plays cell 5
+X . .
+. O .
+. . .
+X plays cell 2
+X X .
+. O .
+. . .
+O plays cell 3
+X X O
+. O .
+. . .
+X plays cell 4
+X X O
+X O .
+. . .
+O plays cell 7
+X X O
+X O .
+O . .
+Result: O | Moves: 6

@@ -1,0 +1,22 @@
+Gaurang Bhatia | 1WA24CS117
+Resolvent 1 [(False, 'Food', 'Peanuts')]
+Resolvent 2 [(False, 'Eats', 'Anil', 'Peanuts'), (True, 'Killed', 'Anil')]
+Resolvent 3 [(False, 'Eats', 'Apple', 'Peanuts'), (True, 'Killed', 'Apple')]
+Resolvent 4 [(False, 'Eats', 'Harry', 'Peanuts'), (True, 'Killed', 'Harry')]
+Resolvent 5 [(False, 'Eats', 'John', 'Peanuts'), (True, 'Killed', 'John')]
+Resolvent 6 [(False, 'Eats', 'Peanuts', 'Peanuts'), (True, 'Killed', 'Peanuts')]
+Resolvent 7 [(False, 'Eats', 'Vegetables', 'Peanuts'), (True, 'Killed', 'Vegetables')]
+Resolvent 8 [(True, 'Killed', 'Anil')]
+Resolvent 9 [(False, 'Alive', 'Anil'), (False, 'Eats', 'Anil', 'Peanuts')]
+Resolvent 10 [(False, 'Alive', 'Apple'), (False, 'Eats', 'Apple', 'Peanuts')]
+Resolvent 11 [(False, 'Alive', 'Harry'), (False, 'Eats', 'Harry', 'Peanuts')]
+Resolvent 12 [(False, 'Eats', 'Anil', 'Peanuts'), (True, 'Killed', 'Harry')]
+Resolvent 13 [(False, 'Alive', 'John'), (False, 'Eats', 'John', 'Peanuts')]
+Resolvent 14 [(False, 'Alive', 'Peanuts'), (False, 'Eats', 'Peanuts', 'Peanuts')]
+Resolvent 15 [(False, 'Alive', 'Vegetables'), (False, 'Eats', 'Vegetables', 'Peanuts')]
+Resolvent 16 [(False, 'Alive', 'Anil')]
+Resolvent 17 [(False, 'Eats', 'Anil', 'Peanuts')]
+Resolvent 18 [(False, 'Alive', 'Harry'), (False, 'Eats', 'Anil', 'Peanuts')]
+Resolvent 19 [(True, 'Killed', 'Harry')]
+Resolvent 20 EMPTY
+Likes(John, Peanuts) proved: True

@@ -1,0 +1,5 @@
+Gaurang Bhatia | 1WA24CS117
+Initial facts: [('American', 'Robert'), ('Enemy', 'A', 'America'), ('Missile', 'T1'), ('Owns', 'A', 'T1')]
+Round 1 [('Hostile', 'A'), ('Sells', 'Robert', 'T1', 'A'), ('Weapon', 'T1')]
+Round 2 [('Criminal', 'Robert')]
+Criminal(Robert) proved: True

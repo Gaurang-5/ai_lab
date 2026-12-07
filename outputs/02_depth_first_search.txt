@@ -1,0 +1,16 @@
+Gaurang Bhatia | 1WA24CS117
+Total nodes explored: 3
+Total moves: 2
+Moves: ['Right', 'Down']
+Step 0: Start
+1 2 3
+4 0 5
+7 8 6
+Step 1: Right
+1 2 3
+4 5 0
+7 8 6
+Step 2: Down
+1 2 3
+4 5 6
+7 8 0

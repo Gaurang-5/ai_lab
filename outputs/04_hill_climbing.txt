@@ -1,0 +1,6 @@
+Gaurang Bhatia | 1WA24CS117
+N: 4
+Solution: [1, 3, 0, 2]
+Conflicting pairs: 0
+Restarts: 1
+Steps: 8

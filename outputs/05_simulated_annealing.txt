@@ -1,0 +1,4 @@
+Gaurang Bhatia | 1WA24CS117
+Solution: [2, 4, 1, 7, 5, 3, 6, 0]
+Conflicting pairs: 0
+Steps: 882

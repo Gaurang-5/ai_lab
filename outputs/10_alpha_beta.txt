@@ -1,0 +1,5 @@
+Gaurang Bhatia | 1WA24CS117
+Tree: [[[10, 9], [14, 16]], [[5, 4], [50, 3]]]
+Root value: 10
+Visited leaves: 5 of 8
+Cutoffs: 2

@@ -1,0 +1,6 @@
+Gaurang Bhatia | 1WA24CS117
+Location A is dirty
+Suck -> Location A is now clean
+Move Right -> Move to Location B
+Location B is clean
+Total path cost: 2

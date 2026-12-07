@@ -1,0 +1,6 @@
+Gaurang Bhatia | 1WA24CS117
+KB = (Q -> P) AND (P -> NOT Q) AND (Q OR R)
+R entailed: True
+R -> P entailed: False
+Counterexample: {'P': False, 'Q': False, 'R': True}
+Q -> R entailed: True

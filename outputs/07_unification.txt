@@ -1,0 +1,7 @@
+Gaurang Bhatia | 1WA24CS117
+First expression: ('P', 'x', ('f', 'z'))
+Second expression: ('P', 'b', 'y')
+Unification successful
+MGU:
+x = b
+y = ('f', 'z')

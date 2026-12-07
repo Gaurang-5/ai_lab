@@ -1,0 +1,23 @@
+Gaurang Bhatia | 1WA24CS117
+Solution found in 3 moves
+Moves: ['Right', 'Down', 'Right']
+Step 0: Start
+1 2 3
+0 4 6
+7 5 8
+Step 1: Right
+1 2 3
+4 0 6
+7 5 8
+Step 2: Down
+1 2 3
+4 5 6
+7 0 8
+Step 3: Right
+1 2 3
+4 5 6
+7 8 0
+Step 0: g=0, h=3, f=3
+Step 1: g=1, h=2, f=3
+Step 2: g=2, h=1, f=3
+Step 3: g=3, h=0, f=3
