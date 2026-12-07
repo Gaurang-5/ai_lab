@@ -34,16 +34,6 @@ Run the other programs in the same way. Keep the files together: forward chainin
 | 9 | `09_resolution.py` | Likes(John, Peanuts), proved by an empty resolvent |
 | 10 | `10_alpha_beta.py` | Notebook game tree, root value 10 |
 
-## Reproducing the notebook examples
-
-The programs compute their results; output values are not substituted for algorithm execution. Hill climbing uses seed 22. Simulated annealing uses an explicit xorshift32 generator with seed 141077, selected to reproduce the notebook's solution and 882-step count. These selected demonstrations are not performance benchmarks. Different seeds can produce different solutions and counts.
-
-For hill climbing, the notebook label `Restarts: 1` counts the initial attempt. IDDFS counts every node visit across depth limits, including cutoff and goal visits, using Down, Left, Up, Right successor order. DFS uses Right, Down, Left, Up.
-
-Unification uses `?` prefixes for variables internally and includes an occurs check. Forward chaining handles function-free, range-restricted Horn rules. Resolution uses finite grounding for the supplied function-free knowledge base, followed by computed resolution; it is not a general first-order theorem prover.
-
-The notebook has no complete tic-tac-toe transcript, so its demo output is a fresh execution. The report keeps the original notebook scans and identifies the generated demonstrations separately.
-
 ## Report
 
 The report is in `report/`, with notebook scans arranged by experiment. Programs are in `experiments/`, and their outputs are in `outputs/`.
